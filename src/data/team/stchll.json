@@ -5,6 +5,3 @@
   "role": "Потужна",
   "about": "Не люблю Claude code"
 }
-git checkout main
-git pull
-git checkout -b task/me-ваш-github
